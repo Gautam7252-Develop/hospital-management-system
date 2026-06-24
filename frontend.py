@@ -462,7 +462,7 @@ class AboutHospital(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandey 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -590,7 +590,7 @@ class Documentation(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandey 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -770,7 +770,7 @@ class Profile(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -960,7 +960,7 @@ class Notifications(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandey 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -1114,7 +1114,7 @@ class AddNotifications(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandey 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -1347,7 +1347,7 @@ class Settings(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandey 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -1524,7 +1524,7 @@ class AdminFunctions(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandey 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -1627,7 +1627,7 @@ class AdminDisplayFunction(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandey 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -2313,7 +2313,7 @@ class DoctorFunctions(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -2413,7 +2413,7 @@ class DoctorDisplayFunction(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -2907,7 +2907,7 @@ class PatientFunctions(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -2998,7 +2998,7 @@ class PatientDisplayFunction(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -3304,7 +3304,7 @@ class EmployeeFunctions(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -3385,7 +3385,7 @@ class EmployeeDisplayFunction(Screen):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline= Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline= Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -3596,7 +3596,7 @@ class AdminAfterLogin(Screen, Widget):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline = Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline = Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -3703,7 +3703,7 @@ class DoctorAfterLogin(Screen, Widget):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline = Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline = Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -3809,7 +3809,7 @@ class PatientAfterLogin(Screen, Widget):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline = Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline = Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
@@ -3915,7 +3915,7 @@ class EmployeeAfterLogin(Screen, Widget):
         self.tagline.pos_hint = {"x":-0.27, "top": 0.525}
         self.add_widget(self.tagline)
 
-        self.creatorline = Button(text="About Creator: Gautam Pandey", font_size=13, color=(1,1,1,1))
+        self.creatorline = Button(text="About Creator: Gautam Pandeyi 8", font_size=13, color=(1,1,1,1))
         self.creatorline.pos_hint = {"x":0.7, "top": 0.05}
         self.creatorline.size_hint = (0.28,0.05)
         self.creatorline.background_color = (1,1,1,0)
