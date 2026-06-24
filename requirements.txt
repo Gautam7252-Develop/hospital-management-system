@@ -1,0 +1,16 @@
+certifi
+chardet
+docutils
+idna
+Kivy
+kivy-deps.angle
+kivy-deps.glew
+kivy-deps.gstreamer
+kivy-deps.sdl2
+Kivy-Garden
+psycopg2-binary
+Pygments
+pypiwin32
+pywin32
+requests
+urllib3
